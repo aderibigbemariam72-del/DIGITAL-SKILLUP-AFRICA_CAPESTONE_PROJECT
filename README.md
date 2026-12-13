@@ -55,7 +55,7 @@ The executive dashboard is designed to provide a view of the organization's fina
 - Year, Month, Branch and Department slicers.
 
 ### VISUALIZATION
-https://github.com/aderibigbemariam72-del/DIGITAL-SKILLUP-AFRICA_CAPESTONE_PROJECT/blob/main/Dashboard.png
+![Dashboard Preview](https://github.com/aderibigbemariam72-del/DIGITAL-SKILLUP-AFRICA_CAPESTONE_PROJECT/blob/main/Dashboard.png)
 
 ### KEY FINDINGS
 - Revenue grew up by 52.63% in 2025 but gross profit only grew by 6.41%
