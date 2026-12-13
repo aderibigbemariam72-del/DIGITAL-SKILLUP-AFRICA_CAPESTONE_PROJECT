@@ -45,6 +45,22 @@ Data cleaning and preparation was carried out using Power Query. The key activit
 ### DATA MODELING
  A relational data model was created using a star-schema approach. The financial transaction table serves as the central fact table.
 
+ ### FINANCIAL METRICS DAX MEASURES
+ This project includes financial measures such as: 
+- Total Revenue
+- Total Costs
+- PL Amount
+- Profit Before TAx
+- Cost of Sales
+- Gross Profit
+- Gross Margin
+- Operating Expenses
+- Other expenses
+- Other Income
+- Revenue Growth
+- Revenue YoY
+- Revenue MoM and So on.
+
 ### DASHBOARD FEATURES
 The executive dashboard is designed to provide a view of the organization's financial performance. Its key reporting areas includes:
 - Revenue trend and growth
