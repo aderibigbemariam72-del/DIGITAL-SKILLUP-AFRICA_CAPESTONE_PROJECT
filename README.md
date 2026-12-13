@@ -20,27 +20,43 @@ Over the last two financial years (2024-2025), Finsight Ltd. experienced aggress
 - Evaluate branch level and department level cost efficiencies
 - Provide data-backed actionable strategic recommendations for executive leadership.
 
-  ### TOOLS
-  - Microsoft Excel (Source data and initial data inspection)
-  - Power Query (Data cleaning and preparation)
-  - DAX (Financial calculations and Time intelligence)
-  - Microsoft Power BI (Data modeling and Visualization).
+ ### TOOLS
+ - Microsoft Excel (Source data and initial data inspection)
+ - Power Query (Data cleaning and preparation)
+ - DAX (Financial calculations and Time intelligence)
+ - Microsoft Power BI (Data modeling and Visualization).
  
-    ### DATASET
-    This project uses financial transaction data covering 2024 and 2025 which includes the following tables:
-    - FactFinancialTransactions
-    - DimAccount
-    - DimDepartment
-    - DimBranch
-    - DimCostCentre.
+### DATASET
+ This project uses financial transaction data covering 2024 and 2025 which includes the following tables:
+- FactFinancialTransactions
+- DimAccount
+- DimDepartment
+- DimBranch
+- DimCostCentre.
    
-      ### DATA CLEANING AND PREPARATION
-      Data cleaning and preparation was carried out using Power Query. The key activities included:
-      - Getting the data into Power Query
-      - promoting the headers
-      - Checking for duplicates and correcting data types
-      - identifying missing or unmatched departemnt and costcentre identifiers.
+### DATA CLEANING AND PREPARATION
+Data cleaning and preparation was carried out using Power Query. The key activities included:
+- Getting the data into Power Query
+- promoting the headers
+- Checking for duplicates and correcting data types
+- identifying missing or unmatched departemnt and costcentre identifiers.
       Missing department and costcentre identifiers were assigned to designated unassigned categories to maintain data integrity.
 
-     ### DATA MODELING
-    A relational data model was created using a star-schema approach. The financial transaction table serves as the central fact table.
+### DATA MODELING
+ A relational data model was created using a star-schema approach. The financial transaction table serves as the central fact table.
+
+### DASHBOARD FEATURES
+The executive dashboard is designed to provide a view of the organization's financial performance. Its key reporting areas includes:
+- Revenue trend and growth
+- Profitability
+- Monthly trend
+- Expenses Breakdown
+- Revenue and cost by Branch
+- Year, Month< Branch amd Department slicers.
+
+### KEY FINDINGS
+- Revenue grew up by 52.63% in 2025 but gross profit only grew by 6.41%
+- Gross margin fell from 16.73% to 11.67% and the PBT loss widened from 691.10m naira to 1.38bn
+- Landed cost items (import, customs and freight) and Diesel are the main drivers
+- The biggest losses sit in Lagos Mainland, Lagos Island Kano and Ibadan.
+
