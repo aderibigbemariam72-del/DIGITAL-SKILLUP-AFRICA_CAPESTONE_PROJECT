@@ -52,11 +52,21 @@ The executive dashboard is designed to provide a view of the organization's fina
 - Monthly trend
 - Expenses Breakdown
 - Revenue and cost by Branch
-- Year, Month< Branch amd Department slicers.
+- Year, Month, Branch and Department slicers.
 
 ### KEY FINDINGS
 - Revenue grew up by 52.63% in 2025 but gross profit only grew by 6.41%
 - Gross margin fell from 16.73% to 11.67% and the PBT loss widened from 691.10m naira to 1.38bn
 - Landed cost items (import, customs and freight) and Diesel are the main drivers
 - The biggest losses sit in Lagos Mainland, Lagos Island Kano and Ibadan.
+
+### BUSINESS RECOMMENDATION
+Based on the financial trends identified, the following management actions are recommended: 
+- Cut the energy cost base
+- Protect landed cost margin
+- Fix distribution efficiency and branch acccountability.
+
+### CONCLUSION 
+The Finsight Business Analytics project demonstartes the application of data analytics and business intelligence in financial performance monitoring.
+By transforming financial transaction records into meaningful insights, the project highlights the importance of looking beyond revenue growth to understanding profitability, cost efficiencies and overall business performance.
 
