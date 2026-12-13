@@ -1,5 +1,5 @@
 # DIGITAL SKILLUP AFRICA CAPESTONE PROJECT
-Financial performance analysis and interactive executive dashoard using Power BI, DAX, and Power Query. 
+
 
 ## PROJECT TOPIC: Finsight Nigeria Business Analytics
 
@@ -10,5 +10,5 @@ The dashboard transforms raw financial data into interactive visual reports that
 
 ### BUSINESS PROBLEM
 Over the last two financial years (2024-2025), Finsight Ltd. experienced aggressive topline revenue growth across its wholesale and retail distributions channels. However, during the recent executive board meeting, the managing director expressed grave concern:
-Revenue is surging but profit margins are actively compressing and net profit before tax is flat to declining.
-We need to understand exaclty why revenue growth is not translating into profit growth.
+- Revenue is surging but profit margins are actively compressing and net profit before tax is flat to declining.
+- We need to understand exaclty why revenue growth is not translating into profit growth.
