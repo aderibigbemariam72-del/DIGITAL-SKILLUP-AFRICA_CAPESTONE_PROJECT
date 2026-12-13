@@ -59,7 +59,7 @@ Data cleaning and preparation was carried out using Power Query. The key activit
 - Other Income
 - Revenue Growth
 - Revenue YoY
-- Revenue MoM and So on.
+- Revenue MoM and So on.(https://github.com/aderibigbemariam72-del/DIGITAL-SKILLUP-AFRICA_CAPESTONE_PROJECT/blob/main/FINSIGHT%20BUSINESS%20ANALYTICS%20DAX%20MEASURES.pdf)
 
 ### DASHBOARD FEATURES
 The executive dashboard is designed to provide a view of the organization's financial performance. Its key reporting areas includes:
