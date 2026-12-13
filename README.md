@@ -70,3 +70,9 @@ Based on the financial trends identified, the following management actions are r
 The Finsight Business Analytics project demonstartes the application of data analytics and business intelligence in financial performance monitoring.
 By transforming financial transaction records into meaningful insights, the project highlights the importance of looking beyond revenue growth to understanding profitability, cost efficiencies and overall business performance.
 
+### VISUALIZATION
+
+
+
+
+
