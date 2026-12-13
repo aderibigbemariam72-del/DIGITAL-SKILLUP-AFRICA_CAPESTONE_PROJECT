@@ -45,7 +45,7 @@ Data cleaning and preparation was carried out using Power Query. The key activit
 ### DATA MODELING
  A relational data model was created using a star-schema approach. The financial transaction table serves as the central fact table.
 
- ### FINANCIAL METRICS DAX MEASURES
+ ### FINANCIAL METRICS AND DAX MEASURES
  This project includes financial measures such as: 
 - Total Revenue
 - Total Costs
