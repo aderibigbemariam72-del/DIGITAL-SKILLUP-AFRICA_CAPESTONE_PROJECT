@@ -12,3 +12,35 @@ The dashboard transforms raw financial data into interactive visual reports that
 Over the last two financial years (2024-2025), Finsight Ltd. experienced aggressive topline revenue growth across its wholesale and retail distributions channels. However, during the recent executive board meeting, the managing director expressed grave concern:
 - Revenue is surging but profit margins are actively compressing and net profit before tax is flat to declining.
 - We need to understand exaclty why revenue growth is not translating into profit growth.
+
+ ### PROJECT OBJECTIVES
+- Produce monthly interactive profit and loss statement
+- Compare period over period financial performance (2024 vs 2025)
+- Pinpoint the major operational and macroeconomic expense drivers behing profit margins compressions
+- Evaluate branch level and department level cost efficiencies
+- Provide data-backed actionable strategic recommendations for executive leadership.
+
+  ### TOOLS
+  - Microsoft Excel (Source data and initial data inspection)
+  - Power Query (Data cleaning and preparation)
+  - DAX (Financial calculations and Time intelligence)
+  - Microsoft Power BI (Data modeling and Visualization).
+ 
+    ### DATASET
+    This project uses financial transaction data covering 2024 and 2025 which includes the following tables:
+    - FactFinancialTransactions
+    - DimAccount
+    - DimDepartment
+    - DimBranch
+    - DimCostCentre.
+   
+      ### DATA CLEANING AND PREPARATION
+      Data cleaning and preparation was carried out using Power Query. The key activities included:
+      - Getting the data into Power Query
+      - promoting the headers
+      - Checking for duplicates and correcting data types
+      - identifying missing or unmatched departemnt and costcentre identifiers.
+      Missing department and costcentre identifiers were assigned to designated unassigned categories to maintain data integrity.
+
+     ### DATA MODELING
+    A relational data model was created using a star-schema approach. The financial transaction table serves as the central fact table.
