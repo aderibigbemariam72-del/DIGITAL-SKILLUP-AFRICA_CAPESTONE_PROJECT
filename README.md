@@ -54,6 +54,9 @@ The executive dashboard is designed to provide a view of the organization's fina
 - Revenue and cost by Branch
 - Year, Month, Branch and Department slicers.
 
+### VISUALIZATION
+https://github.com/aderibigbemariam72-del/DIGITAL-SKILLUP-AFRICA_CAPESTONE_PROJECT/blob/main/Dashboard.png
+
 ### KEY FINDINGS
 - Revenue grew up by 52.63% in 2025 but gross profit only grew by 6.41%
 - Gross margin fell from 16.73% to 11.67% and the PBT loss widened from 691.10m naira to 1.38bn
@@ -70,8 +73,7 @@ Based on the financial trends identified, the following management actions are r
 The Finsight Business Analytics project demonstartes the application of data analytics and business intelligence in financial performance monitoring.
 By transforming financial transaction records into meaningful insights, the project highlights the importance of looking beyond revenue growth to understanding profitability, cost efficiencies and overall business performance.
 
-### VISUALIZATION
-https://github.com/aderibigbemariam72-del/DIGITAL-SKILLUP-AFRICA_CAPESTONE_PROJECT/blob/main/Dashboard.png
+
 
 
 
