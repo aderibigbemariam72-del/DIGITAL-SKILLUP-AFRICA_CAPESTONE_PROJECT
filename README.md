@@ -71,6 +71,7 @@ The Finsight Business Analytics project demonstartes the application of data ana
 By transforming financial transaction records into meaningful insights, the project highlights the importance of looking beyond revenue growth to understanding profitability, cost efficiencies and overall business performance.
 
 ### VISUALIZATION
+https://github.com/aderibigbemariam72-del/DIGITAL-SKILLUP-AFRICA_CAPESTONE_PROJECT/blob/main/Dashboard.png
 
 
 
